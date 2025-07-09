@@ -1,0 +1,25 @@
+[0.468s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_bringup -- -j8 -l8
+[0.934s] [100%] Built target odom2tf
+[1.038s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_bringup -- -j8 -l8
+[1.046s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_bringup
+[1.085s] -- Install configuration: ""
+[1.085s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/lib/fishbot_bringup/odom2tf
+[1.085s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/launch
+[1.085s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/launch/bringup.launch.py
+[1.085s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/launch/urdf2tf.launch.py
+[1.086s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/ament_index/resource_index/package_run_dependencies/fishbot_bringup
+[1.086s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/ament_index/resource_index/parent_prefix_path/fishbot_bringup
+[1.086s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/environment/ament_prefix_path.sh
+[1.087s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/environment/ament_prefix_path.dsv
+[1.087s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/environment/path.sh
+[1.087s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/environment/path.dsv
+[1.087s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/local_setup.bash
+[1.087s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/local_setup.sh
+[1.087s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/local_setup.zsh
+[1.088s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/local_setup.dsv
+[1.088s] -- Installing: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.dsv
+[1.088s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/ament_index/resource_index/packages/fishbot_bringup
+[1.088s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/cmake/fishbot_bringupConfig.cmake
+[1.088s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/cmake/fishbot_bringupConfig-version.cmake
+[1.088s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.xml
+[1.287s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_bringup

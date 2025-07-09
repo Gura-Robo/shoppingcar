@@ -1,0 +1,6 @@
+Invoking command in '/home/orangepi/fishbot_ws/build/ldlidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/ldlidar -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/ldlidar
+Invoked command in '/home/orangepi/fishbot_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/ldlidar -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/ldlidar
+Invoking command in '/home/orangepi/fishbot_ws/build/ldlidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ldlidar -- -j8 -l8
+Invoked command in '/home/orangepi/fishbot_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ldlidar -- -j8 -l8
+Invoking command in '/home/orangepi/fishbot_ws/build/ldlidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ldlidar
+Invoked command in '/home/orangepi/fishbot_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ldlidar

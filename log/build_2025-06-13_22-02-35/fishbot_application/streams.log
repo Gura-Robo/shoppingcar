@@ -1,0 +1,46 @@
+[0.930s] Invoking command in '/home/orangepi/fishbot_ws/src/fishbot_application': PYTHONPATH=/home/orangepi/fishbot_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_application build --build-base /home/orangepi/fishbot_ws/build/fishbot_application/build install --record /home/orangepi/fishbot_ws/build/fishbot_application/install.log --single-version-externally-managed install_data
+[1.209s] running egg_info
+[1.209s] creating ../../build/fishbot_application/fishbot_application.egg-info
+[1.210s] writing ../../build/fishbot_application/fishbot_application.egg-info/PKG-INFO
+[1.210s] writing dependency_links to ../../build/fishbot_application/fishbot_application.egg-info/dependency_links.txt
+[1.210s] writing entry points to ../../build/fishbot_application/fishbot_application.egg-info/entry_points.txt
+[1.211s] writing requirements to ../../build/fishbot_application/fishbot_application.egg-info/requires.txt
+[1.211s] writing top-level names to ../../build/fishbot_application/fishbot_application.egg-info/top_level.txt
+[1.211s] writing manifest file '../../build/fishbot_application/fishbot_application.egg-info/SOURCES.txt'
+[1.213s] reading manifest file '../../build/fishbot_application/fishbot_application.egg-info/SOURCES.txt'
+[1.214s] writing manifest file '../../build/fishbot_application/fishbot_application.egg-info/SOURCES.txt'
+[1.214s] running build
+[1.214s] running build_py
+[1.214s] creating /home/orangepi/fishbot_ws/build/fishbot_application/build
+[1.214s] creating /home/orangepi/fishbot_ws/build/fishbot_application/build/lib
+[1.215s] creating /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application
+[1.215s] copying fishbot_application/waypoint_follower.py -> /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application
+[1.215s] copying fishbot_application/nav_to_pose.py -> /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application
+[1.215s] copying fishbot_application/__init__.py -> /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application
+[1.215s] copying fishbot_application/init_robot_pose.py -> /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application
+[1.216s] copying fishbot_application/get_robot_pose.py -> /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application
+[1.216s] running install
+[1.216s] running install_lib
+[1.217s] creating /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application
+[1.217s] copying /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application/waypoint_follower.py -> /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application
+[1.217s] copying /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application/nav_to_pose.py -> /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application
+[1.218s] copying /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application/__init__.py -> /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application
+[1.218s] copying /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application/init_robot_pose.py -> /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application
+[1.218s] copying /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application/get_robot_pose.py -> /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application
+[1.218s] byte-compiling /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application/waypoint_follower.py to waypoint_follower.cpython-310.pyc
+[1.219s] byte-compiling /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application/nav_to_pose.py to nav_to_pose.cpython-310.pyc
+[1.219s] byte-compiling /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application/__init__.py to __init__.cpython-310.pyc
+[1.219s] byte-compiling /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application/init_robot_pose.py to init_robot_pose.cpython-310.pyc
+[1.220s] byte-compiling /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application/get_robot_pose.py to get_robot_pose.cpython-310.pyc
+[1.220s] running install_data
+[1.220s] creating /home/orangepi/fishbot_ws/install/fishbot_application/share/ament_index
+[1.221s] creating /home/orangepi/fishbot_ws/install/fishbot_application/share/ament_index/resource_index
+[1.221s] creating /home/orangepi/fishbot_ws/install/fishbot_application/share/ament_index/resource_index/packages
+[1.221s] copying resource/fishbot_application -> /home/orangepi/fishbot_ws/install/fishbot_application/share/ament_index/resource_index/packages
+[1.221s] copying package.xml -> /home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application
+[1.221s] running install_egg_info
+[1.223s] Copying ../../build/fishbot_application/fishbot_application.egg-info to /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application-0.0.0-py3.10.egg-info
+[1.224s] running install_scripts
+[1.253s] Installing init_robot_pose script to /home/orangepi/fishbot_ws/install/fishbot_application/lib/fishbot_application
+[1.254s] writing list of installed files to '/home/orangepi/fishbot_ws/build/fishbot_application/install.log'
+[1.324s] Invoked command in '/home/orangepi/fishbot_ws/src/fishbot_application' returned '0': PYTHONPATH=/home/orangepi/fishbot_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_application build --build-base /home/orangepi/fishbot_ws/build/fishbot_application/build install --record /home/orangepi/fishbot_ws/build/fishbot_application/install.log --single-version-externally-managed install_data

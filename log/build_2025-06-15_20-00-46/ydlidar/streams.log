@@ -1,0 +1,33 @@
+[1.040s] Invoking command in '/home/orangepi/fishbot_ws/build/ydlidar': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ydlidar -- -j8 -l8
+[1.215s] [ 91%] Built target ydlidar_node
+[1.228s] [100%] Built target ydlidar_client
+[1.448s] Invoked command in '/home/orangepi/fishbot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ydlidar -- -j8 -l8
+[1.453s] Invoking command in '/home/orangepi/fishbot_ws/build/ydlidar': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ydlidar
+[1.507s] -- Install configuration: ""
+[1.507s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/lib/ydlidar/ydlidar_node
+[1.507s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/lib/ydlidar/ydlidar_client
+[1.508s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/launch
+[1.508s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/launch/ydlidar_launch.py
+[1.508s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/launch/ydlidar.py
+[1.508s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/params
+[1.508s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/params/ydlidar.yaml
+[1.508s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/startup
+[1.508s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/startup/initenv.sh
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/config
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/config/ydlidar.rviz
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ament_index/resource_index/package_run_dependencies/ydlidar
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ament_index/resource_index/parent_prefix_path/ydlidar
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/environment/ament_prefix_path.sh
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/environment/ament_prefix_path.dsv
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/environment/path.sh
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/environment/path.dsv
+[1.509s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/local_setup.bash
+[1.510s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/local_setup.sh
+[1.510s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/local_setup.zsh
+[1.510s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/local_setup.dsv
+[1.510s] -- Installing: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.dsv
+[1.510s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ament_index/resource_index/packages/ydlidar
+[1.510s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/cmake/ydlidarConfig.cmake
+[1.510s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/cmake/ydlidarConfig-version.cmake
+[1.510s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.xml
+[1.549s] Invoked command in '/home/orangepi/fishbot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ydlidar

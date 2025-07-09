@@ -1,0 +1,25 @@
+[0.539s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_bringup -- -j8 -l8
+[0.742s] [100%] Built target odom2tf
+[1.125s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_bringup -- -j8 -l8
+[1.128s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_bringup
+[1.287s] -- Install configuration: ""
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/lib/fishbot_bringup/odom2tf
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/launch
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/launch/bringup.launch.py
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/launch/urdf2tf.launch.py
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/ament_index/resource_index/package_run_dependencies/fishbot_bringup
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/ament_index/resource_index/parent_prefix_path/fishbot_bringup
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/environment/ament_prefix_path.sh
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/environment/ament_prefix_path.dsv
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/environment/path.sh
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/environment/path.dsv
+[1.287s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/local_setup.bash
+[1.288s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/local_setup.sh
+[1.288s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/local_setup.zsh
+[1.288s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/local_setup.dsv
+[1.288s] -- Installing: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.dsv
+[1.288s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/ament_index/resource_index/packages/fishbot_bringup
+[1.288s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/cmake/fishbot_bringupConfig.cmake
+[1.288s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/cmake/fishbot_bringupConfig-version.cmake
+[1.289s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.xml
+[1.417s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_bringup

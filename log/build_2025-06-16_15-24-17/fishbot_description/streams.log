@@ -1,0 +1,22 @@
+[0.654s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_description -- -j8 -l8
+[1.190s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_description -- -j8 -l8
+[1.198s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_description
+[1.320s] -- Install configuration: ""
+[1.320s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/urdf
+[1.320s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot.urdf
+[1.320s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[1.321s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[1.321s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[1.322s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[1.323s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+[1.324s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[1.324s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+[1.325s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+[1.325s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[1.326s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[1.326s] -- Installing: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.dsv
+[1.327s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[1.327s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[1.328s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[1.328s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.xml
+[1.442s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_description

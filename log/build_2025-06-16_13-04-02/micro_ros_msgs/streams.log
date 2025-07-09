@@ -1,0 +1,286 @@
+[0.106s] Invoking command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/micro_ros_msgs -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/micro_ros_msgs
+[1.201s] -- The C compiler identification is GNU 11.4.0
+[1.201s] -- The CXX compiler identification is GNU 11.4.0
+[1.202s] -- Detecting C compiler ABI info
+[1.202s] -- Detecting C compiler ABI info - done
+[1.202s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.202s] -- Detecting C compile features
+[1.202s] -- Detecting C compile features - done
+[1.202s] -- Detecting CXX compiler ABI info
+[1.202s] -- Detecting CXX compiler ABI info - done
+[1.202s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.202s] -- Detecting CXX compile features
+[1.202s] -- Detecting CXX compile features - done
+[1.202s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.821s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.046s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.065s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.089s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.258s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.395s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.956s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[4.444s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.431s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.489s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[5.490s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[5.660s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[5.661s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.662s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[5.666s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[5.781s] -- Found PythonExtra: .so  
+[5.927s] -- Added test 'copyright' to check source files copyright and LICENSE
+[5.941s] -- Added test 'lint_cmake' to check CMake code style
+[5.946s] -- Added test 'xmllint' to check XML markup files
+[5.996s] -- Configuring done
+[6.137s] -- Generating done
+[6.166s] -- Build files have been written to: /home/orangepi/fishbot_ws/build/micro_ros_msgs
+[6.184s] Invoked command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/micro_ros_msgs -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/micro_ros_msgs
+[6.195s] Invoking command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/micro_ros_msgs -- -j8 -l8
+[6.417s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[6.446s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.546s] [  4%] Built target ament_cmake_python_copy_micro_ros_msgs
+[7.658s] running egg_info
+[7.663s] creating micro_ros_msgs.egg-info
+[7.668s] writing micro_ros_msgs.egg-info/PKG-INFO
+[7.669s] writing dependency_links to micro_ros_msgs.egg-info/dependency_links.txt
+[7.670s] writing top-level names to micro_ros_msgs.egg-info/top_level.txt
+[7.671s] writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[7.672s] reading manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[7.672s] writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[7.754s] [  4%] Built target ament_cmake_python_build_micro_ros_msgs_egg
+[8.853s] [  4%] Built target micro_ros_msgs__cpp
+[8.878s] [  6%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.942s] [  8%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[8.950s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[9.333s] [ 12%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__functions.c.o[0m
+[9.358s] [ 14%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__functions.c.o[0m
+[9.366s] [ 17%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__functions.c.o[0m
+[9.741s] [ 19%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_generator_c.so[0m
+[9.970s] [ 19%] Built target micro_ros_msgs__rosidl_generator_c
+[10.057s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[10.151s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[10.151s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[10.708s] [ 27%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/graph__type_support.cpp.o[0m
+[10.748s] [ 31%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/node__type_support.cpp.o[0m
+[10.757s] [ 31%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/entity__type_support.cpp.o[0m
+[10.983s] [ 34%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/graph__type_support.cpp.o[0m
+[11.865s] [ 36%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/graph__type_support.c.o[0m
+[11.922s] [ 38%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/graph__type_support.cpp.o[0m
+[12.022s] [ 40%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/node__type_support.c.o[0m
+[12.056s] [ 42%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/node__type_support.cpp.o[0m
+[12.147s] [ 44%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/entity__type_support.c.o[0m
+[12.179s] [ 46%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/entity__type_support.cpp.o[0m
+[12.362s] [ 48%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_typesupport_introspection_c.so[0m
+[12.486s] [ 51%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_c.so[0m
+[12.556s] [ 51%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c
+[12.613s] [ 53%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/node__type_support.cpp.o[0m
+[12.684s] [ 53%] Built target micro_ros_msgs__rosidl_typesupport_c
+[12.712s] [ 55%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/graph__type_support.cpp.o[0m
+[12.765s] [ 57%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/entity__type_support.cpp.o[0m
+[14.140s] [ 59%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/graph__type_support_c.cpp.o[0m
+[14.508s] [ 61%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/node__type_support.cpp.o[0m
+[15.672s] [ 63%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/entity__type_support.cpp.o[0m
+[16.364s] [ 65%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[17.051s] [ 65%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp
+[17.052s] [ 68%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[17.183s] [ 70%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/entity__type_support_c.cpp.o[0m
+[17.565s] [ 70%] Built target micro_ros_msgs__rosidl_typesupport_introspection_cpp
+[17.580s] [ 72%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_cpp.so[0m
+[17.765s] [ 72%] Built target micro_ros_msgs__rosidl_typesupport_cpp
+[18.256s] [ 74%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/node__type_support_c.cpp.o[0m
+[19.648s] [ 76%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[19.908s] [ 76%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c
+[20.020s] [ 76%] Built target micro_ros_msgs
+[20.136s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[21.929s] [ 78%] Built target micro_ros_msgs__py
+[22.084s] [ 80%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_graph_s.c.o[0m
+[23.021s] [ 82%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_entity_s.c.o[0m
+[23.930s] [ 85%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_node_s.c.o[0m
+[24.447s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/libmicro_ros_msgs__rosidl_generator_py.so[0m
+[24.792s] [ 87%] Built target micro_ros_msgs__rosidl_generator_py
+[25.064s] [ 89%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[25.560s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[25.698s] [ 91%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c__pyext
+[25.804s] [ 93%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[26.201s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[26.363s] [ 95%] Built target micro_ros_msgs__rosidl_typesupport_c__pyext
+[26.454s] [ 97%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[26.915s] [100%] [32m[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[27.088s] [100%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c__pyext
+[27.144s] Invoked command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/micro_ros_msgs -- -j8 -l8
+[27.163s] Invoking command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/micro_ros_msgs
+[27.210s] -- Install configuration: ""
+[27.212s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/ament_index/resource_index/rosidl_interfaces/micro_ros_msgs
+[27.220s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[27.225s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[27.237s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.h
+[27.240s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.h
+[27.273s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_c__visibility_control.h
+[27.275s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[27.275s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.c
+[27.276s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.h
+[27.276s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.c
+[27.277s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.h
+[27.277s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.h
+[27.277s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.h
+[27.278s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.h
+[27.278s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.h
+[27.279s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.h
+[27.318s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.h
+[27.320s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.c
+[27.321s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.h
+[27.326s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.h
+[27.330s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.sh
+[27.331s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.dsv
+[27.332s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so
+[27.338s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so" to ""
+[27.339s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[27.340s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[27.341s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[27.358s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[27.372s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_c.h
+[27.378s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_c.h
+[27.379s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_c.h
+[27.380s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so
+[27.380s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[27.381s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[27.385s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[27.389s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[27.392s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[27.393s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_c.h
+[27.393s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.c
+[27.412s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_c.h
+[27.419s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.c
+[27.421s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_c.h
+[27.424s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.c
+[27.425s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so
+[27.426s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so" to ""
+[27.427s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so
+[27.428s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so" to ""
+[27.432s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[27.435s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[27.436s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.hpp
+[27.437s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.hpp
+[27.446s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.hpp
+[27.447s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[27.462s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[27.463s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.hpp
+[27.463s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.hpp
+[27.464s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.hpp
+[27.464s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__builder.hpp
+[27.465s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__traits.hpp
+[27.465s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__traits.hpp
+[27.466s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__builder.hpp
+[27.466s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.hpp
+[27.467s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__traits.hpp
+[27.467s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.hpp
+[27.468s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__builder.hpp
+[27.468s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.hpp
+[27.469s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[27.469s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[27.469s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[27.470s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[27.470s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/dds_fastrtps
+[27.471s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_cpp.hpp
+[27.471s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_cpp.hpp
+[27.471s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_cpp.hpp
+[27.472s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so
+[27.473s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[27.473s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[27.481s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[27.501s] -- Up-to-date: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[27.510s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_cpp.hpp
+[27.512s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.cpp
+[27.516s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_cpp.hpp
+[27.533s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.cpp
+[27.538s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.cpp
+[27.539s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_cpp.hpp
+[27.540s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so
+[27.540s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[27.541s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so
+[27.541s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so" to ""
+[27.542s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.sh
+[27.542s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.dsv
+[27.543s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info
+[27.557s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/top_level.txt
+[27.558s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/dependency_links.txt
+[27.559s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/SOURCES.txt
+[27.563s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-3.0.1-py3.10.egg-info/PKG-INFO
+[27.563s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs
+[27.578s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/libmicro_ros_msgs__rosidl_generator_py.so
+[27.586s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[27.587s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[27.588s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[27.588s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[27.589s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[27.590s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/__init__.py
+[27.590s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg
+[27.597s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph_s.c
+[27.597s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity_s.c
+[27.598s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity.py
+[27.599s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node_s.c
+[27.600s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/__init__.py
+[27.600s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node.py
+[27.603s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph.py
+[27.604s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c
+[27.605s] Listing '/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs'...
+[27.613s] Compiling '/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/__init__.py'...
+[27.617s] Listing '/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg'...
+[27.625s] Compiling '/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/__init__.py'...
+[27.635s] Compiling '/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity.py'...
+[27.637s] Compiling '/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph.py'...
+[27.638s] Compiling '/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node.py'...
+[27.638s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[27.639s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""
+[27.645s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[27.649s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""
+[27.650s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[27.651s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""
+[27.651s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so
+[27.652s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so" to ""
+[27.652s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.idl
+[27.653s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.idl
+[27.653s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.idl
+[27.654s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.msg
+[27.698s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.msg
+[27.699s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.msg
+[27.702s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/ament_index/resource_index/package_run_dependencies/micro_ros_msgs
+[27.706s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/ament_index/resource_index/parent_prefix_path/micro_ros_msgs
+[27.707s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.sh
+[27.708s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.dsv
+[27.711s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.sh
+[27.712s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.dsv
+[27.713s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.bash
+[27.713s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.sh
+[27.714s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.zsh
+[27.715s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.dsv
+[27.715s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv
+[27.765s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/ament_index/resource_index/packages/micro_ros_msgs
+[27.774s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport.cmake
+[27.775s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport-noconfig.cmake
+[27.789s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[27.790s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[27.790s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport.cmake
+[27.791s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[27.791s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport.cmake
+[27.794s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[27.795s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cppExport.cmake
+[27.795s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[27.796s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[27.797s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[27.797s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[27.826s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport.cmake
+[27.828s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[27.828s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport.cmake
+[27.829s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport-noconfig.cmake
+[27.831s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake-extras.cmake
+[27.835s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[27.843s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[27.867s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[27.880s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[27.881s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[27.888s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[27.889s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig.cmake
+[27.890s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig-version.cmake
+[27.890s] -- Installing: /home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.xml
+[27.912s] Invoked command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/micro_ros_msgs

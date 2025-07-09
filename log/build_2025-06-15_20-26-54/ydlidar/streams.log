@@ -1,0 +1,33 @@
+[1.024s] Invoking command in '/home/orangepi/fishbot_ws/build/ydlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ydlidar -- -j8 -l8
+[1.303s] [  8%] Built target ydlidar_client
+[1.319s] [100%] Built target ydlidar_node
+[1.874s] Invoked command in '/home/orangepi/fishbot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ydlidar -- -j8 -l8
+[1.879s] Invoking command in '/home/orangepi/fishbot_ws/build/ydlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ydlidar
+[1.895s] -- Install configuration: ""
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/lib/ydlidar/ydlidar_node
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/lib/ydlidar/ydlidar_client
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/launch
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/launch/ydlidar_launch.py
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/launch/ydlidar.py
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/params
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/params/ydlidar.yaml
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/startup
+[1.904s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/startup/initenv.sh
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/config
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/config/ydlidar.rviz
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ament_index/resource_index/package_run_dependencies/ydlidar
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ament_index/resource_index/parent_prefix_path/ydlidar
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/environment/ament_prefix_path.sh
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/environment/ament_prefix_path.dsv
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/environment/path.sh
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/environment/path.dsv
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/local_setup.bash
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/local_setup.sh
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/local_setup.zsh
+[1.905s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/local_setup.dsv
+[1.905s] -- Installing: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.dsv
+[1.906s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ament_index/resource_index/packages/ydlidar
+[1.906s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/cmake/ydlidarConfig.cmake
+[1.906s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/cmake/ydlidarConfig-version.cmake
+[1.906s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.xml
+[1.958s] Invoked command in '/home/orangepi/fishbot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ydlidar

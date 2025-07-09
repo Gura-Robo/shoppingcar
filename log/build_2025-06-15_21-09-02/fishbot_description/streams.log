@@ -1,0 +1,22 @@
+[0.554s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_description -- -j8 -l8
+[1.091s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_description -- -j8 -l8
+[1.133s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_description
+[1.224s] -- Install configuration: ""
+[1.230s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/urdf
+[1.235s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/urdf/fishbot.urdf
+[1.235s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[1.236s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[1.237s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[1.237s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[1.239s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+[1.239s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[1.240s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+[1.240s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+[1.241s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[1.241s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[1.242s] -- Installing: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.dsv
+[1.243s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[1.244s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[1.244s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[1.245s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.xml
+[1.545s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_description

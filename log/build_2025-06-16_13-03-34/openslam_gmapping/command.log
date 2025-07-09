@@ -1,0 +1,2 @@
+Invoking command in '/home/orangepi/fishbot_ws/build/openslam_gmapping': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/slam_gmapping/openslam_gmapping -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/openslam_gmapping
+Invoked command in '/home/orangepi/fishbot_ws/build/openslam_gmapping' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/slam_gmapping/openslam_gmapping -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/openslam_gmapping

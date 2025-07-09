@@ -1,0 +1,688 @@
+[0.139s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.139s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7fbab9cac0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fbab9c4f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fbab9c4f0>>)
+[0.328s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.328s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.328s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.329s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.329s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/orangepi/fishbot_ws'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.329s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.346s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.347s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extensions ['ignore', 'ignore_ament_install']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'ignore'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'ignore_ament_install'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extensions ['colcon_pkg']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'colcon_pkg'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extensions ['colcon_meta']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'colcon_meta'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extensions ['ros']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_application) by extension 'ros'
+[0.352s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fishbot_application' with type 'ros.ament_python' and name 'fishbot_application'
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extension 'ignore'
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extension 'ignore_ament_install'
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extensions ['colcon_pkg']
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extension 'colcon_pkg'
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extensions ['colcon_meta']
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extension 'colcon_meta'
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extensions ['ros']
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_bringup) by extension 'ros'
+[0.353s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fishbot_bringup' with type 'ros.ament_cmake' and name 'fishbot_bringup'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'ignore'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'ignore_ament_install'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extensions ['colcon_pkg']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'colcon_pkg'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extensions ['colcon_meta']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'colcon_meta'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extensions ['ros']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_description) by extension 'ros'
+[0.354s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fishbot_description' with type 'ros.ament_cmake' and name 'fishbot_description'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extensions ['ignore', 'ignore_ament_install']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'ignore'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'ignore_ament_install'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extensions ['colcon_pkg']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'colcon_pkg'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extensions ['colcon_meta']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'colcon_meta'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extensions ['ros']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/fishbot_navigation2) by extension 'ros'
+[0.356s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fishbot_navigation2' with type 'ros.ament_cmake' and name 'fishbot_navigation2'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extensions ['ignore', 'ignore_ament_install']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extension 'ignore'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extension 'ignore_ament_install'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extensions ['colcon_pkg']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extension 'colcon_pkg'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extensions ['colcon_meta']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extension 'colcon_meta'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extensions ['ros']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar) by extension 'ros'
+[0.357s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ldlidar' with type 'ros.ament_cmake' and name 'ldlidar'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extensions ['ignore', 'ignore_ament_install']
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extension 'ignore'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extension 'ignore_ament_install'
+[0.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extensions ['colcon_pkg']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extension 'colcon_pkg'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extensions ['colcon_meta']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extension 'colcon_meta'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extensions ['ros']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extension 'ros'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extensions ['cmake', 'python']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extension 'cmake'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extension 'python'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extensions ['python_setup_py']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent) by extension 'python_setup_py'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extensions ['ignore', 'ignore_ament_install']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extension 'ignore'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extension 'ignore_ament_install'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extensions ['colcon_pkg']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extension 'colcon_pkg'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extensions ['colcon_meta']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extension 'colcon_meta'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extensions ['ros']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/micro_ros_agent) by extension 'ros'
+[0.360s] DEBUG:colcon.colcon_core.package_identification:Package 'src/micro-ROS-Agent/micro_ros_agent' with type 'ros.ament_cmake' and name 'micro_ros_agent'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extensions ['ignore', 'ignore_ament_install']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extension 'ignore'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extension 'ignore_ament_install'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extensions ['colcon_pkg']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extension 'colcon_pkg'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extensions ['colcon_meta']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extension 'colcon_meta'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extensions ['ros']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extension 'ros'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extensions ['cmake', 'python']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extension 'cmake'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extension 'python'
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extensions ['python_setup_py']
+[0.360s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap) by extension 'python_setup_py'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extensions ['ignore', 'ignore_ament_install']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extension 'ignore'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extension 'ignore_ament_install'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extensions ['colcon_pkg']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extension 'colcon_pkg'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extensions ['colcon_meta']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extension 'colcon_meta'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extensions ['ros']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extension 'ros'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extensions ['cmake', 'python']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extension 'cmake'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extension 'python'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extensions ['python_setup_py']
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/hooks) by extension 'python_setup_py'
+[0.361s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extensions ['ignore', 'ignore_ament_install']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extension 'ignore'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extension 'ignore_ament_install'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extensions ['colcon_pkg']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extension 'colcon_pkg'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extensions ['colcon_meta']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extension 'colcon_meta'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extensions ['ros']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extension 'ros'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extensions ['cmake', 'python']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extension 'cmake'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extension 'python'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extensions ['python_setup_py']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro-ROS-Agent/snap/local) by extension 'python_setup_py'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extension 'ignore'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extension 'ignore_ament_install'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extensions ['colcon_pkg']
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extension 'colcon_pkg'
+[0.362s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extensions ['colcon_meta']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extension 'colcon_meta'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extensions ['ros']
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_msgs) by extension 'ros'
+[0.363s] DEBUG:colcon.colcon_core.package_identification:Package 'src/micro_ros_msgs' with type 'ros.ament_cmake' and name 'micro_ros_msgs'
+[0.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extensions ['ignore', 'ignore_ament_install']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extension 'ignore'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extension 'ignore_ament_install'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extensions ['colcon_pkg']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extension 'colcon_pkg'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extensions ['colcon_meta']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extension 'colcon_meta'
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extensions ['ros']
+[0.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_serial2wifi) by extension 'ros'
+[0.365s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_serial2wifi' with type 'ros.ament_python' and name 'ros_serail2wifi'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extension 'ignore'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extension 'ignore_ament_install'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extensions ['colcon_pkg']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extension 'colcon_pkg'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extensions ['colcon_meta']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extension 'colcon_meta'
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extensions ['ros']
+[0.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2) by extension 'ros'
+[0.366s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ydlidar_ros2' with type 'ros.ament_cmake' and name 'ydlidar'
+[0.366s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.366s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.366s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.366s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.366s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.392s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_args' from command line to 'None'
+[0.392s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_target' from command line to 'None'
+[0.392s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.392s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_clean_cache' from command line to 'False'
+[0.392s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_clean_first' from command line to 'False'
+[0.392s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'cmake_force_configure' from command line to 'False'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'ament_cmake_args' from command line to 'None'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'catkin_cmake_args' from command line to 'None'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_application' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.393s] DEBUG:colcon.colcon_core.verb:Building package 'fishbot_application' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/fishbot_application', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/fishbot_application', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/fishbot_application', 'symlink_install': False, 'test_result_base': None}
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'cmake_args' from command line to 'None'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'cmake_target' from command line to 'None'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.393s] Level 5:colcon.colcon_core.verb:set package 'fishbot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.393s] DEBUG:colcon.colcon_core.verb:Building package 'fishbot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/fishbot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/fishbot_bringup', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/fishbot_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_args' from command line to 'None'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_target' from command line to 'None'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.394s] DEBUG:colcon.colcon_core.verb:Building package 'fishbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/fishbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/fishbot_description', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/fishbot_description', 'symlink_install': False, 'test_result_base': None}
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_args' from command line to 'None'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_target' from command line to 'None'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.394s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_clean_first' from command line to 'False'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'cmake_force_configure' from command line to 'False'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'ament_cmake_args' from command line to 'None'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'fishbot_navigation2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.395s] DEBUG:colcon.colcon_core.verb:Building package 'fishbot_navigation2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/fishbot_navigation2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/fishbot_navigation2', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/fishbot_navigation2', 'symlink_install': False, 'test_result_base': None}
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'cmake_args' from command line to 'None'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'cmake_target' from command line to 'None'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'cmake_clean_cache' from command line to 'False'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'cmake_clean_first' from command line to 'False'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'cmake_force_configure' from command line to 'False'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'ament_cmake_args' from command line to 'None'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'catkin_cmake_args' from command line to 'None'
+[0.395s] Level 5:colcon.colcon_core.verb:set package 'ldlidar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.395s] DEBUG:colcon.colcon_core.verb:Building package 'ldlidar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/ldlidar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/ldlidar', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/ldlidar', 'symlink_install': False, 'test_result_base': None}
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_args' from command line to 'None'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_target' from command line to 'None'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.396s] DEBUG:colcon.colcon_core.verb:Building package 'micro_ros_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/micro_ros_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/micro_ros_msgs', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/micro_ros_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'cmake_args' from command line to 'None'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'cmake_target' from command line to 'None'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'cmake_clean_cache' from command line to 'False'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'cmake_clean_first' from command line to 'False'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'cmake_force_configure' from command line to 'False'
+[0.396s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'ament_cmake_args' from command line to 'None'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'catkin_cmake_args' from command line to 'None'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ros_serail2wifi' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.397s] DEBUG:colcon.colcon_core.verb:Building package 'ros_serail2wifi' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/ros_serail2wifi', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/ros_serail2wifi', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/ros_serial2wifi', 'symlink_install': False, 'test_result_base': None}
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'cmake_args' from command line to 'None'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'cmake_target' from command line to 'None'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'cmake_clean_cache' from command line to 'False'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'cmake_clean_first' from command line to 'False'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'cmake_force_configure' from command line to 'False'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'ament_cmake_args' from command line to 'None'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'catkin_cmake_args' from command line to 'None'
+[0.397s] Level 5:colcon.colcon_core.verb:set package 'ydlidar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.397s] DEBUG:colcon.colcon_core.verb:Building package 'ydlidar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/ydlidar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/ydlidar', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/ydlidar_ros2', 'symlink_install': False, 'test_result_base': None}
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_args' from command line to 'None'
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_target' from command line to 'None'
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_clean_first' from command line to 'False'
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_force_configure' from command line to 'False'
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'ament_cmake_args' from command line to 'None'
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.398s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.398s] DEBUG:colcon.colcon_core.verb:Building package 'micro_ros_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/orangepi/fishbot_ws/build/micro_ros_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/orangepi/fishbot_ws/install/micro_ros_agent', 'merge_install': False, 'path': '/home/orangepi/fishbot_ws/src/micro-ROS-Agent/micro_ros_agent', 'symlink_install': False, 'test_result_base': None}
+[0.398s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.400s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.400s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/orangepi/fishbot_ws/src/micro_ros_msgs' with build type 'ament_cmake'
+[0.400s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/orangepi/fishbot_ws/src/micro_ros_msgs'
+[0.404s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.404s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.404s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.411s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/orangepi/fishbot_ws/src/fishbot_application' with build type 'ament_python'
+[0.412s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_application', 'ament_prefix_path')
+[0.412s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/hook/ament_prefix_path.ps1'
+[0.413s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/hook/ament_prefix_path.dsv'
+[0.414s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/hook/ament_prefix_path.sh'
+[0.415s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.415s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.424s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/orangepi/fishbot_ws/src/fishbot_bringup' with build type 'ament_cmake'
+[0.424s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/orangepi/fishbot_ws/src/fishbot_bringup'
+[0.425s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.425s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.433s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/orangepi/fishbot_ws/src/fishbot_description' with build type 'ament_cmake'
+[0.434s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/orangepi/fishbot_ws/src/fishbot_description'
+[0.435s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.435s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.441s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/orangepi/fishbot_ws/src/fishbot_navigation2' with build type 'ament_cmake'
+[0.442s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/orangepi/fishbot_ws/src/fishbot_navigation2'
+[0.442s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.443s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.449s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/orangepi/fishbot_ws/src/ldlidar' with build type 'ament_cmake'
+[0.449s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/orangepi/fishbot_ws/src/ldlidar'
+[0.450s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.450s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.459s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/orangepi/fishbot_ws/src/ros_serial2wifi' with build type 'ament_python'
+[0.459s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_serail2wifi', 'ament_prefix_path')
+[0.460s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/hook/ament_prefix_path.ps1'
+[0.461s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/hook/ament_prefix_path.dsv'
+[0.462s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/hook/ament_prefix_path.sh'
+[0.463s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.463s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.469s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/orangepi/fishbot_ws/src/ydlidar_ros2' with build type 'ament_cmake'
+[0.469s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/orangepi/fishbot_ws/src/ydlidar_ros2'
+[0.470s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.470s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.493s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/micro_ros_msgs -- -j8 -l8
+[0.963s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/orangepi/fishbot_ws/src/fishbot_application'
+[0.964s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.964s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.974s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_bringup -- -j8 -l8
+[0.989s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_description -- -j8 -l8
+[0.999s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_navigation2 -- -j8 -l8
+[1.019s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ldlidar -- -j8 -l8
+[1.404s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/orangepi/fishbot_ws/src/ros_serial2wifi'
+[1.404s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.404s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.455s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/ydlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ydlidar -- -j8 -l8
+[1.457s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_description -- -j8 -l8
+[1.476s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_description
+[1.479s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_navigation2 -- -j8 -l8
+[1.486s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_navigation2
+[1.489s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_bringup -- -j8 -l8
+[1.491s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_bringup
+[1.495s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ldlidar -- -j8 -l8
+[1.499s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ldlidar
+[1.500s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/micro_ros_msgs -- -j8 -l8
+[1.510s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/micro_ros_msgs
+[1.555s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_description)
+[1.570s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description' for CMake module files
+[1.573s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description' for CMake config files
+[1.575s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_description', 'cmake_prefix_path')
+[1.575s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.ps1'
+[1.577s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.dsv'
+[1.578s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.sh'
+[1.579s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description/bin'
+[1.579s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description/lib/pkgconfig/fishbot_description.pc'
+[1.580s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description/lib/python3.10/site-packages'
+[1.580s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description/bin'
+[1.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.ps1'
+[1.583s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.dsv'
+[1.585s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.sh'
+[1.587s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.bash'
+[1.589s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.zsh'
+[1.591s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/fishbot_description/share/colcon-core/packages/fishbot_description)
+[1.593s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_description)
+[1.593s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description' for CMake module files
+[1.594s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description' for CMake config files
+[1.597s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_description', 'cmake_prefix_path')
+[1.598s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.ps1'
+[1.603s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.dsv'
+[1.607s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/hook/cmake_prefix_path.sh'
+[1.612s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description/bin'
+[1.612s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description/lib/pkgconfig/fishbot_description.pc'
+[1.614s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description/lib/python3.10/site-packages'
+[1.615s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_description/bin'
+[1.617s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.ps1'
+[1.622s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.dsv'
+[1.626s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.sh'
+[1.630s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.bash'
+[1.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_description/share/fishbot_description/package.zsh'
+[1.650s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_description
+[1.654s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/fishbot_description/share/colcon-core/packages/fishbot_description)
+[1.656s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_navigation2)
+[1.656s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2' for CMake module files
+[1.662s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2' for CMake config files
+[1.663s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_navigation2', 'cmake_prefix_path')
+[1.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.ps1'
+[1.667s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.dsv'
+[1.669s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.sh'
+[1.680s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2/bin'
+[1.681s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2/lib/pkgconfig/fishbot_navigation2.pc'
+[1.683s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2/lib/python3.10/site-packages'
+[1.684s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2/bin'
+[1.686s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.ps1'
+[1.689s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.dsv'
+[1.690s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.sh'
+[1.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.bash'
+[1.695s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_navigation2
+[1.697s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.zsh'
+[1.699s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/colcon-core/packages/fishbot_navigation2)
+[1.702s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_navigation2)
+[1.703s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2' for CMake module files
+[1.706s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2' for CMake config files
+[1.706s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_navigation2', 'cmake_prefix_path')
+[1.708s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.ps1'
+[1.710s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.dsv'
+[1.712s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/hook/cmake_prefix_path.sh'
+[1.713s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2/bin'
+[1.713s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2/lib/pkgconfig/fishbot_navigation2.pc'
+[1.713s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2/lib/python3.10/site-packages'
+[1.713s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_navigation2/bin'
+[1.714s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.ps1'
+[1.715s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.dsv'
+[1.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.sh'
+[1.716s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.bash'
+[1.716s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.zsh'
+[1.717s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/fishbot_navigation2/share/colcon-core/packages/fishbot_navigation2)
+[1.717s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ldlidar)
+[1.718s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar' for CMake module files
+[1.720s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar' for CMake config files
+[1.721s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ldlidar
+[1.722s] Level 1:colcon.colcon_core.shell:create_environment_hook('ldlidar', 'cmake_prefix_path')
+[1.723s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/hook/cmake_prefix_path.ps1'
+[1.724s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/hook/cmake_prefix_path.dsv'
+[1.725s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/hook/cmake_prefix_path.sh'
+[1.729s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/lib'
+[1.729s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/bin'
+[1.730s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/lib/pkgconfig/ldlidar.pc'
+[1.730s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/lib/python3.10/site-packages'
+[1.730s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/bin'
+[1.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.ps1'
+[1.732s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.dsv'
+[1.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.sh'
+[1.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.bash'
+[1.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.zsh'
+[1.735s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/ldlidar/share/colcon-core/packages/ldlidar)
+[1.736s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ldlidar)
+[1.736s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar' for CMake module files
+[1.737s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar' for CMake config files
+[1.737s] Level 1:colcon.colcon_core.shell:create_environment_hook('ldlidar', 'cmake_prefix_path')
+[1.738s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/hook/cmake_prefix_path.ps1'
+[1.739s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/hook/cmake_prefix_path.dsv'
+[1.739s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/hook/cmake_prefix_path.sh'
+[1.740s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/lib'
+[1.741s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/bin'
+[1.741s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/lib/pkgconfig/ldlidar.pc'
+[1.741s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/lib/python3.10/site-packages'
+[1.741s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ldlidar/bin'
+[1.742s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.ps1'
+[1.743s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.dsv'
+[1.744s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.sh'
+[1.744s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.bash'
+[1.745s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.zsh'
+[1.746s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/ldlidar/share/colcon-core/packages/ldlidar)
+[1.746s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_bringup)
+[1.748s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_bringup
+[1.748s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup' for CMake module files
+[1.749s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup' for CMake config files
+[1.749s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_bringup', 'cmake_prefix_path')
+[1.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/hook/cmake_prefix_path.ps1'
+[1.750s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/hook/cmake_prefix_path.dsv'
+[1.751s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/hook/cmake_prefix_path.sh'
+[1.752s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/lib'
+[1.752s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/bin'
+[1.753s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/lib/pkgconfig/fishbot_bringup.pc'
+[1.753s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/lib/python3.10/site-packages'
+[1.753s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/bin'
+[1.754s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.ps1'
+[1.755s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.dsv'
+[1.756s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.sh'
+[1.756s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.bash'
+[1.757s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.zsh'
+[1.758s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/fishbot_bringup/share/colcon-core/packages/fishbot_bringup)
+[1.759s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_bringup)
+[1.760s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup' for CMake module files
+[1.760s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup' for CMake config files
+[1.761s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_bringup', 'cmake_prefix_path')
+[1.761s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/hook/cmake_prefix_path.ps1'
+[1.762s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/hook/cmake_prefix_path.dsv'
+[1.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/hook/cmake_prefix_path.sh'
+[1.764s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/lib'
+[1.764s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/bin'
+[1.764s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/lib/pkgconfig/fishbot_bringup.pc'
+[1.765s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/lib/python3.10/site-packages'
+[1.765s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_bringup/bin'
+[1.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.ps1'
+[1.767s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.dsv'
+[1.768s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.sh'
+[1.768s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.bash'
+[1.770s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_bringup/share/fishbot_bringup/package.zsh'
+[1.771s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/fishbot_bringup/share/colcon-core/packages/fishbot_bringup)
+[1.773s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_msgs)
+[1.774s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs' for CMake module files
+[1.775s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/micro_ros_msgs
+[1.776s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs' for CMake config files
+[1.776s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'cmake_prefix_path')
+[1.777s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.ps1'
+[1.778s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.dsv'
+[1.779s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.sh'
+[1.780s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib'
+[1.780s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'ld_library_path_lib')
+[1.780s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.ps1'
+[1.781s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.dsv'
+[1.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.sh'
+[1.783s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/bin'
+[1.783s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/pkgconfig/micro_ros_msgs.pc'
+[1.783s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/python3.10/site-packages'
+[1.784s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/bin'
+[1.784s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.ps1'
+[1.785s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv'
+[1.786s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.sh'
+[1.787s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.bash'
+[1.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.zsh'
+[1.789s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/colcon-core/packages/micro_ros_msgs)
+[1.790s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_msgs)
+[1.790s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs' for CMake module files
+[1.791s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs' for CMake config files
+[1.792s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'cmake_prefix_path')
+[1.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.ps1'
+[1.794s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.dsv'
+[1.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.sh'
+[1.796s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib'
+[1.796s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'ld_library_path_lib')
+[1.796s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.ps1'
+[1.797s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.dsv'
+[1.798s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.sh'
+[1.799s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/bin'
+[1.799s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/pkgconfig/micro_ros_msgs.pc'
+[1.799s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib/python3.10/site-packages'
+[1.800s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_msgs/bin'
+[1.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.ps1'
+[1.801s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv'
+[1.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.sh'
+[1.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.bash'
+[1.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.zsh'
+[1.805s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/micro_ros_msgs/share/colcon-core/packages/micro_ros_msgs)
+[1.806s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/orangepi/fishbot_ws/src/micro-ROS-Agent/micro_ros_agent' with build type 'ament_cmake'
+[1.806s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/orangepi/fishbot_ws/src/micro-ROS-Agent/micro_ros_agent'
+[1.807s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.807s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.816s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ydlidar -- -j8 -l8
+[1.821s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/ydlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ydlidar
+[1.833s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/orangepi/fishbot_ws/install/micro_ros_msgs:/home/orangepi/fishbot_ws/install/ydlidar:/home/orangepi/fishbot_ws/install/micro_ros_agent:/home/orangepi/fishbot_ws/install/ldlidar:/home/orangepi/fishbot_ws/install/fishbot_navigation2:/home/orangepi/fishbot_ws/install/fishbot_description:/home/orangepi/fishbot_ws/install/fishbot_bringup:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble LD_LIBRARY_PATH=/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib:/home/orangepi/fishbot_ws/install/micro_ros_agent/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/micro_ros_agent -- -j8 -l8
+[1.866s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar)
+[1.868s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar' for CMake module files
+[1.871s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar' for CMake config files
+[1.873s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ydlidar
+[1.873s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar', 'cmake_prefix_path')
+[1.874s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/hook/cmake_prefix_path.ps1'
+[1.875s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/hook/cmake_prefix_path.dsv'
+[1.875s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/hook/cmake_prefix_path.sh'
+[1.877s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/lib'
+[1.877s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/bin'
+[1.877s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/lib/pkgconfig/ydlidar.pc'
+[1.877s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/lib/python3.10/site-packages'
+[1.878s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/bin'
+[1.878s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.ps1'
+[1.895s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.dsv'
+[1.896s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.sh'
+[1.898s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.bash'
+[1.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.zsh'
+[1.904s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/ydlidar/share/colcon-core/packages/ydlidar)
+[1.910s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar)
+[1.911s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar' for CMake module files
+[1.912s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar' for CMake config files
+[1.912s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar', 'cmake_prefix_path')
+[1.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/hook/cmake_prefix_path.ps1'
+[1.914s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/hook/cmake_prefix_path.dsv'
+[1.915s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/hook/cmake_prefix_path.sh'
+[1.916s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/lib'
+[1.916s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/bin'
+[1.916s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/lib/pkgconfig/ydlidar.pc'
+[1.916s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/lib/python3.10/site-packages'
+[1.917s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ydlidar/bin'
+[1.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.ps1'
+[1.926s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.dsv'
+[1.928s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.sh'
+[1.929s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.bash'
+[1.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ydlidar/share/ydlidar/package.zsh'
+[1.932s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/ydlidar/share/colcon-core/packages/ydlidar)
+[2.029s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/src/fishbot_application': PYTHONPATH=/home/orangepi/fishbot_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_application build --build-base /home/orangepi/fishbot_ws/build/fishbot_application/build install --record /home/orangepi/fishbot_ws/build/fishbot_application/install.log --single-version-externally-managed install_data
+[2.076s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/orangepi/fishbot_ws/install/micro_ros_msgs:/home/orangepi/fishbot_ws/install/ydlidar:/home/orangepi/fishbot_ws/install/micro_ros_agent:/home/orangepi/fishbot_ws/install/ldlidar:/home/orangepi/fishbot_ws/install/fishbot_navigation2:/home/orangepi/fishbot_ws/install/fishbot_description:/home/orangepi/fishbot_ws/install/fishbot_bringup:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble LD_LIBRARY_PATH=/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib:/home/orangepi/fishbot_ws/install/micro_ros_agent/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/micro_ros_agent -- -j8 -l8
+[2.085s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/orangepi/fishbot_ws/install/micro_ros_msgs:/home/orangepi/fishbot_ws/install/ydlidar:/home/orangepi/fishbot_ws/install/micro_ros_agent:/home/orangepi/fishbot_ws/install/ldlidar:/home/orangepi/fishbot_ws/install/fishbot_navigation2:/home/orangepi/fishbot_ws/install/fishbot_description:/home/orangepi/fishbot_ws/install/fishbot_bringup:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble LD_LIBRARY_PATH=/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib:/home/orangepi/fishbot_ws/install/micro_ros_agent/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/micro_ros_agent
+[2.123s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_agent)
+[2.125s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent' for CMake module files
+[2.129s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent' for CMake config files
+[2.134s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'cmake_prefix_path')
+[2.136s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.ps1'
+[2.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/orangepi/fishbot_ws/install/micro_ros_msgs:/home/orangepi/fishbot_ws/install/ydlidar:/home/orangepi/fishbot_ws/install/micro_ros_agent:/home/orangepi/fishbot_ws/install/ldlidar:/home/orangepi/fishbot_ws/install/fishbot_navigation2:/home/orangepi/fishbot_ws/install/fishbot_description:/home/orangepi/fishbot_ws/install/fishbot_bringup:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble LD_LIBRARY_PATH=/home/orangepi/fishbot_ws/install/micro_ros_msgs/lib:/home/orangepi/fishbot_ws/install/micro_ros_agent/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/micro_ros_agent
+[2.143s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.dsv'
+[2.144s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.sh'
+[2.145s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/lib'
+[2.146s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'ld_library_path_lib')
+[2.146s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.ps1'
+[2.147s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.dsv'
+[2.148s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.sh'
+[2.149s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/bin'
+[2.149s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/lib/pkgconfig/micro_ros_agent.pc'
+[2.150s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/lib/python3.10/site-packages'
+[2.150s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/bin'
+[2.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.ps1'
+[2.152s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv'
+[2.153s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.sh'
+[2.156s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.bash'
+[2.159s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.zsh'
+[2.161s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/micro_ros_agent/share/colcon-core/packages/micro_ros_agent)
+[2.162s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_agent)
+[2.163s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent' for CMake module files
+[2.163s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent' for CMake config files
+[2.164s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'cmake_prefix_path')
+[2.165s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.ps1'
+[2.166s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.dsv'
+[2.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.sh'
+[2.167s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/lib'
+[2.168s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'ld_library_path_lib')
+[2.168s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.ps1'
+[2.169s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.dsv'
+[2.169s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.sh'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/bin'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/lib/pkgconfig/micro_ros_agent.pc'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/lib/python3.10/site-packages'
+[2.171s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/micro_ros_agent/bin'
+[2.172s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.ps1'
+[2.173s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv'
+[2.174s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.sh'
+[2.175s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.bash'
+[2.176s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/micro_ros_agent/share/micro_ros_agent/package.zsh'
+[2.176s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/micro_ros_agent/share/colcon-core/packages/micro_ros_agent)
+[2.187s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/orangepi/fishbot_ws/src/ros_serial2wifi': PYTHONPATH=/home/orangepi/fishbot_ws/build/ros_serail2wifi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_serail2wifi build --build-base /home/orangepi/fishbot_ws/build/ros_serail2wifi/build install --record /home/orangepi/fishbot_ws/build/ros_serail2wifi/install.log --single-version-externally-managed install_data
+[2.505s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_application' for CMake module files
+[2.507s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/src/fishbot_application' returned '0': PYTHONPATH=/home/orangepi/fishbot_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_application build --build-base /home/orangepi/fishbot_ws/build/fishbot_application/build install --record /home/orangepi/fishbot_ws/build/fishbot_application/install.log --single-version-externally-managed install_data
+[2.507s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_application' for CMake config files
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_application/lib'
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_application/bin'
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_application/lib/pkgconfig/fishbot_application.pc'
+[2.509s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages'
+[2.509s] Level 1:colcon.colcon_core.shell:create_environment_hook('fishbot_application', 'pythonpath')
+[2.509s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/hook/pythonpath.ps1'
+[2.510s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/hook/pythonpath.dsv'
+[2.510s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/hook/pythonpath.sh'
+[2.511s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/fishbot_application/bin'
+[2.511s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fishbot_application)
+[2.512s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/package.ps1'
+[2.512s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/package.dsv'
+[2.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/package.sh'
+[2.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/package.bash'
+[2.514s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application/package.zsh'
+[2.514s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/fishbot_application/share/colcon-core/packages/fishbot_application)
+[2.637s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ros_serail2wifi' for CMake module files
+[2.638s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ros_serail2wifi' for CMake config files
+[2.639s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ros_serail2wifi/lib'
+[2.639s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ros_serail2wifi/bin'
+[2.639s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/pkgconfig/ros_serail2wifi.pc'
+[2.639s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages'
+[2.640s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_serail2wifi', 'pythonpath')
+[2.640s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/hook/pythonpath.ps1'
+[2.641s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/hook/pythonpath.dsv'
+[2.641s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/hook/pythonpath.sh'
+[2.642s] Level 1:colcon.colcon_core.environment:checking '/home/orangepi/fishbot_ws/install/ros_serail2wifi/bin'
+[2.642s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_serail2wifi)
+[2.642s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/package.ps1'
+[2.643s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/package.dsv'
+[2.644s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/package.sh'
+[2.644s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/package.bash'
+[2.645s] INFO:colcon.colcon_core.shell:Creating package script '/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi/package.zsh'
+[2.645s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/orangepi/fishbot_ws/install/ros_serail2wifi/share/colcon-core/packages/ros_serail2wifi)
+[2.645s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.646s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.646s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.646s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.646s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/orangepi/fishbot_ws/src/ros_serial2wifi' returned '0': PYTHONPATH=/home/orangepi/fishbot_ws/build/ros_serail2wifi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_serail2wifi build --build-base /home/orangepi/fishbot_ws/build/ros_serail2wifi/build install --record /home/orangepi/fishbot_ws/build/ros_serail2wifi/install.log --single-version-externally-managed install_data
+[2.658s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.658s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.658s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.703s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.705s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/orangepi/fishbot_ws/install/local_setup.ps1'
+[2.708s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/orangepi/fishbot_ws/install/_local_setup_util_ps1.py'
+[2.712s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/orangepi/fishbot_ws/install/setup.ps1'
+[2.715s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/orangepi/fishbot_ws/install/local_setup.sh'
+[2.715s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/orangepi/fishbot_ws/install/_local_setup_util_sh.py'
+[2.716s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/orangepi/fishbot_ws/install/setup.sh'
+[2.718s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/orangepi/fishbot_ws/install/local_setup.bash'
+[2.719s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/orangepi/fishbot_ws/install/setup.bash'
+[2.722s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/orangepi/fishbot_ws/install/local_setup.zsh'
+[2.723s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/orangepi/fishbot_ws/install/setup.zsh'

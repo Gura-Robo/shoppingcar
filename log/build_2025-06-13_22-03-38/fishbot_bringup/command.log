@@ -1,0 +1,6 @@
+Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/fishbot_bringup -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/fishbot_bringup
+Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/fishbot_bringup -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/fishbot_bringup
+Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_bringup -- -j8 -l8
+Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_bringup -- -j8 -l8
+Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_bringup
+Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_bringup

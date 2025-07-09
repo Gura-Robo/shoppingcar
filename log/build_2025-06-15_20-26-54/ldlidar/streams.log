@@ -1,0 +1,31 @@
+[0.499s] Invoking command in '/home/orangepi/fishbot_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ldlidar -- -j8 -l8
+[1.036s] [35m[1mConsolidate compiler generated dependencies of target ldlidar[0m
+[1.037s] [ 16%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/src/main.cpp.o[0m
+[8.717s] [ 33%] [32m[1mLinking CXX executable ldlidar[0m
+[9.154s] [100%] Built target ldlidar
+[9.198s] Invoked command in '/home/orangepi/fishbot_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/ldlidar -- -j8 -l8
+[9.206s] Invoking command in '/home/orangepi/fishbot_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ldlidar
+[9.235s] -- Install configuration: ""
+[9.236s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/lib/ldlidar/LD14P_scan_fre.py
+[9.236s] -- Installing: /home/orangepi/fishbot_ws/install/ldlidar/lib/ldlidar/ldlidar
+[9.245s] -- Set runtime path of "/home/orangepi/fishbot_ws/install/ldlidar/lib/ldlidar/ldlidar" to ""
+[9.247s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar//launch
+[9.248s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar//launch/ld14p.launch.py
+[9.248s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar//rviz2
+[9.249s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar//rviz2/ldlidar.rviz
+[9.250s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ament_index/resource_index/package_run_dependencies/ldlidar
+[9.250s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ament_index/resource_index/parent_prefix_path/ldlidar
+[9.251s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/environment/ament_prefix_path.sh
+[9.251s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/environment/ament_prefix_path.dsv
+[9.252s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/environment/path.sh
+[9.253s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/environment/path.dsv
+[9.257s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/local_setup.bash
+[9.258s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/local_setup.sh
+[9.259s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/local_setup.zsh
+[9.260s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/local_setup.dsv
+[9.261s] -- Installing: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.dsv
+[9.261s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ament_index/resource_index/packages/ldlidar
+[9.263s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/cmake/ldlidarConfig.cmake
+[9.264s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/cmake/ldlidarConfig-version.cmake
+[9.265s] -- Up-to-date: /home/orangepi/fishbot_ws/install/ldlidar/share/ldlidar/package.xml
+[9.267s] Invoked command in '/home/orangepi/fishbot_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/orangepi/fishbot_ws/install/ros_serail2wifi:/home/orangepi/fishbot_ws/install/fishbot_application:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/ldlidar

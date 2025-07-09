@@ -1,0 +1,39 @@
+[0.543s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_navigation2 -- -j8 -l8
+[1.105s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/fishbot_navigation2 -- -j8 -l8
+[1.108s] Invoking command in '/home/orangepi/fishbot_ws/build/fishbot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_navigation2
+[1.212s] -- Install configuration: ""
+[1.213s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/launch
+[1.213s] -- Installing: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/launch/navigation2.launch.py
+[1.214s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/config
+[1.214s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/config/nav2_params.yaml
+[1.215s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps
+[1.216s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test5.yaml
+[1.216s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/room.pgm
+[1.218s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test.yaml
+[1.219s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test3.yaml
+[1.219s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test2.yaml
+[1.220s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test5.pgm
+[1.220s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test2.pgm
+[1.221s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test.pgm
+[1.221s] -- Installing: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/liujiao6lou.yaml
+[1.222s] -- Installing: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/liujiao6lou.pgm
+[1.222s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test3.pgm
+[1.223s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test4.pgm
+[1.224s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/test4.yaml
+[1.224s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/maps/room.yaml
+[1.225s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/ament_index/resource_index/package_run_dependencies/fishbot_navigation2
+[1.226s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/ament_index/resource_index/parent_prefix_path/fishbot_navigation2
+[1.226s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/environment/ament_prefix_path.sh
+[1.227s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/environment/ament_prefix_path.dsv
+[1.228s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/environment/path.sh
+[1.228s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/environment/path.dsv
+[1.229s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/local_setup.bash
+[1.230s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/local_setup.sh
+[1.230s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/local_setup.zsh
+[1.230s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/local_setup.dsv
+[1.230s] -- Installing: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.dsv
+[1.230s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/ament_index/resource_index/packages/fishbot_navigation2
+[1.230s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/cmake/fishbot_navigation2Config.cmake
+[1.230s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/cmake/fishbot_navigation2Config-version.cmake
+[1.230s] -- Up-to-date: /home/orangepi/fishbot_ws/install/fishbot_navigation2/share/fishbot_navigation2/package.xml
+[1.300s] Invoked command in '/home/orangepi/fishbot_ws/build/fishbot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/fishbot_navigation2

@@ -1,0 +1,120 @@
+[0.109s] Invoking command in '/home/orangepi/fishbot_ws/build/openslam_gmapping': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/slam_gmapping/openslam_gmapping -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/openslam_gmapping
+[1.199s] -- The C compiler identification is GNU 11.4.0
+[1.200s] -- The CXX compiler identification is GNU 11.4.0
+[1.200s] -- Detecting C compiler ABI info
+[1.200s] -- Detecting C compiler ABI info - done
+[1.200s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.200s] -- Detecting C compile features
+[1.200s] -- Detecting C compile features - done
+[1.200s] -- Detecting CXX compiler ABI info
+[1.200s] -- Detecting CXX compiler ABI info - done
+[1.201s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.201s] -- Detecting CXX compile features
+[1.201s] -- Detecting CXX compile features - done
+[1.203s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.802s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.598s] -- Configuring done
+[2.668s] -- Generating done
+[2.694s] -- Build files have been written to: /home/orangepi/fishbot_ws/build/openslam_gmapping
+[2.800s] Invoked command in '/home/orangepi/fishbot_ws/build/openslam_gmapping' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/orangepi/fishbot_ws/src/slam_gmapping/openslam_gmapping -DCMAKE_INSTALL_PREFIX=/home/orangepi/fishbot_ws/install/openslam_gmapping
+[2.804s] Invoking command in '/home/orangepi/fishbot_ws/build/openslam_gmapping': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/openslam_gmapping -- -j8 -l8
+[3.466s] [  4%] [32mBuilding CXX object utils/CMakeFiles/utils.dir/movement.cpp.o[0m
+[3.467s] [  9%] [32mBuilding CXX object utils/CMakeFiles/utils.dir/stat.cpp.o[0m
+[3.468s] [ 13%] [32mBuilding CXX object sensor/sensor_base/CMakeFiles/sensor_base.dir/sensor.cpp.o[0m
+[3.469s] [ 18%] [32mBuilding CXX object sensor/sensor_base/CMakeFiles/sensor_base.dir/sensorreading.cpp.o[0m
+[4.519s] [ 22%] [32m[1mLinking CXX static library libutils.a[0m
+[4.873s] [ 22%] Built target utils
+[4.910s] [ 27%] [32m[1mLinking CXX static library libsensor_base.a[0m
+[5.056s] [ 27%] Built target sensor_base
+[5.130s] [ 31%] [32mBuilding CXX object sensor/sensor_odometry/CMakeFiles/sensor_odometry.dir/odometryreading.cpp.o[0m
+[5.145s] [ 36%] [32mBuilding CXX object sensor/sensor_range/CMakeFiles/sensor_range.dir/rangereading.cpp.o[0m
+[5.153s] [ 40%] [32mBuilding CXX object sensor/sensor_odometry/CMakeFiles/sensor_odometry.dir/odometrysensor.cpp.o[0m
+[5.154s] [ 45%] [32mBuilding CXX object sensor/sensor_range/CMakeFiles/sensor_range.dir/rangesensor.cpp.o[0m
+[6.058s] [ 50%] [32m[1mLinking CXX static library libsensor_odometry.a[0m
+[6.166s] [ 50%] Built target sensor_odometry
+[6.385s] [ 54%] [32m[1mLinking CXX static library libsensor_range.a[0m
+[6.663s] [ 54%] Built target sensor_range
+[6.819s] [ 59%] [32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/scanmatcherprocessor.cpp.o[0m
+[6.819s] [ 63%] [32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/smmap.cpp.o[0m
+[6.819s] [ 68%] [32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/scanmatcher.cpp.o[0m
+[6.819s] [ 72%] [32mBuilding CXX object scanmatcher/CMakeFiles/scanmatcher.dir/eig3.cpp.o[0m
+[18.237s] [ 77%] [32m[1mLinking CXX static library libscanmatcher.a[0m
+[18.513s] [ 77%] Built target scanmatcher
+[18.613s] [ 81%] [32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gfsreader.cpp.o[0m
+[23.525s] [ 86%] [32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/motionmodel.cpp.o[0m
+[24.281s] [ 90%] [32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gridslamprocessor_tree.cpp.o[0m
+[26.221s] [ 95%] [32mBuilding CXX object gridfastslam/CMakeFiles/gridfastslam.dir/gridslamprocessor.cpp.o[0m
+[30.140s] [100%] [32m[1mLinking CXX static library libgridfastslam.a[0m
+[30.365s] [100%] Built target gridfastslam
+[30.388s] Invoked command in '/home/orangepi/fishbot_ws/build/openslam_gmapping' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/orangepi/fishbot_ws/build/openslam_gmapping -- -j8 -l8
+[30.389s] Invoking command in '/home/orangepi/fishbot_ws/build/openslam_gmapping': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/openslam_gmapping
+[30.409s] -- Install configuration: ""
+[30.410s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.sh
+[30.411s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.dsv
+[30.412s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include/
+[30.413s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping
+[30.414s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/log
+[30.414s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/log/configuration.h
+[30.415s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/log/sensorlog.h
+[30.416s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor
+[30.417s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_base
+[30.417s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_base/sensorreading.h
+[30.418s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_base/sensor.h
+[30.418s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_odometry
+[30.419s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_odometry/odometryreading.h
+[30.419s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_odometry/odometrysensor.h
+[30.420s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_range
+[30.420s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_range/rangereading.h
+[30.421s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/sensor/sensor_range/rangesensor.h
+[30.421s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/grid
+[30.421s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/grid/harray2d.h
+[30.422s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/grid/map.h
+[30.422s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/grid/accessstate.h
+[30.423s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/grid/array2d.h
+[30.423s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/scanmatcher
+[30.424s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/scanmatcher/scanmatcher.h
+[30.424s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/scanmatcher/smmap.h
+[30.425s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/scanmatcher/icp.h
+[30.425s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/particlefilter
+[30.425s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/particlefilter/particlefilter.h
+[30.426s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/gridfastslam
+[30.426s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/gridfastslam/gridslamprocessor.h
+[30.428s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/gridfastslam/gridslamprocessor.hxx
+[30.428s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/gridfastslam/motionmodel.h
+[30.428s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/utils
+[30.429s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/utils/commandline.h
+[30.429s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/utils/gvalues.h
+[30.430s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/utils/point.h
+[30.430s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/utils/autoptr.h
+[30.431s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/utils/stat.h
+[30.432s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/include//gmapping/utils/macro_params.h
+[30.433s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/ament_index/resource_index/package_run_dependencies/openslam_gmapping
+[30.434s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/ament_index/resource_index/parent_prefix_path/openslam_gmapping
+[30.435s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/ament_prefix_path.sh
+[30.436s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/ament_prefix_path.dsv
+[30.437s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/path.sh
+[30.438s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/path.dsv
+[30.438s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/local_setup.bash
+[30.439s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/local_setup.sh
+[30.440s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/local_setup.zsh
+[30.441s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/local_setup.dsv
+[30.441s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/package.dsv
+[30.442s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/ament_index/resource_index/packages/openslam_gmapping
+[30.443s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/cmake/ament_cmake_export_libraries-extras.cmake
+[30.454s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/cmake/ament_cmake_export_include_directories-extras.cmake
+[30.454s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/cmake/openslam_gmappingConfig.cmake
+[30.454s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/cmake/openslam_gmappingConfig-version.cmake
+[30.455s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/package.xml
+[30.456s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/lib/libgridfastslam.a
+[30.457s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/lib/libscanmatcher.a
+[30.457s] -- Up-to-date: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.sh
+[30.457s] -- Up-to-date: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.dsv
+[30.457s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/lib/libsensor_base.a
+[30.457s] -- Up-to-date: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.sh
+[30.457s] -- Up-to-date: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.dsv
+[30.457s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/lib/libsensor_odometry.a
+[30.458s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/lib/libsensor_range.a
+[30.458s] -- Installing: /home/orangepi/fishbot_ws/install/openslam_gmapping/lib/libutils.a
+[30.458s] -- Up-to-date: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.sh
+[30.458s] -- Up-to-date: /home/orangepi/fishbot_ws/install/openslam_gmapping/share/openslam_gmapping/environment/library_path.dsv
+[30.482s] Invoked command in '/home/orangepi/fishbot_ws/build/openslam_gmapping' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/orangepi/fishbot_ws/build/openslam_gmapping

@@ -1,0 +1,26 @@
+[1.798s] Invoking command in '/home/orangepi/fishbot_ws/src/fishbot_application': PYTHONPATH=/home/orangepi/fishbot_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_application build --build-base /home/orangepi/fishbot_ws/build/fishbot_application/build install --record /home/orangepi/fishbot_ws/build/fishbot_application/install.log --single-version-externally-managed install_data
+[2.127s] running egg_info
+[2.128s] writing ../../build/fishbot_application/fishbot_application.egg-info/PKG-INFO
+[2.129s] writing dependency_links to ../../build/fishbot_application/fishbot_application.egg-info/dependency_links.txt
+[2.130s] writing entry points to ../../build/fishbot_application/fishbot_application.egg-info/entry_points.txt
+[2.130s] writing requirements to ../../build/fishbot_application/fishbot_application.egg-info/requires.txt
+[2.131s] writing top-level names to ../../build/fishbot_application/fishbot_application.egg-info/top_level.txt
+[2.134s] reading manifest file '../../build/fishbot_application/fishbot_application.egg-info/SOURCES.txt'
+[2.136s] writing manifest file '../../build/fishbot_application/fishbot_application.egg-info/SOURCES.txt'
+[2.136s] running build
+[2.137s] running build_py
+[2.138s] copying fishbot_application/navigation_controller.py -> /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application
+[2.138s] running install
+[2.139s] running install_lib
+[2.140s] copying /home/orangepi/fishbot_ws/build/fishbot_application/build/lib/fishbot_application/navigation_controller.py -> /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application
+[2.141s] byte-compiling /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application/navigation_controller.py to navigation_controller.cpython-310.pyc
+[2.142s] running install_data
+[2.143s] copying package.xml -> /home/orangepi/fishbot_ws/install/fishbot_application/share/fishbot_application
+[2.143s] running install_egg_info
+[2.147s] removing '/home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application-0.0.0-py3.10.egg-info' (and everything under it)
+[2.147s] Copying ../../build/fishbot_application/fishbot_application.egg-info to /home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages/fishbot_application-0.0.0-py3.10.egg-info
+[2.148s] running install_scripts
+[2.185s] Installing init_robot_pose script to /home/orangepi/fishbot_ws/install/fishbot_application/lib/fishbot_application
+[2.186s] Installing navigation_controller script to /home/orangepi/fishbot_ws/install/fishbot_application/lib/fishbot_application
+[2.186s] writing list of installed files to '/home/orangepi/fishbot_ws/build/fishbot_application/install.log'
+[2.253s] Invoked command in '/home/orangepi/fishbot_ws/src/fishbot_application' returned '0': PYTHONPATH=/home/orangepi/fishbot_ws/build/fishbot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/fishbot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_application build --build-base /home/orangepi/fishbot_ws/build/fishbot_application/build install --record /home/orangepi/fishbot_ws/build/fishbot_application/install.log --single-version-externally-managed install_data

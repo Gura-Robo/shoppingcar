@@ -1,0 +1,37 @@
+[2.329s] Invoking command in '/home/orangepi/fishbot_ws/src/ros_serial2wifi': PYTHONPATH=/home/orangepi/fishbot_ws/build/ros_serail2wifi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_serail2wifi build --build-base /home/orangepi/fishbot_ws/build/ros_serail2wifi/build install --record /home/orangepi/fishbot_ws/build/ros_serail2wifi/install.log --single-version-externally-managed install_data
+[3.264s] running egg_info
+[3.281s] creating ../../build/ros_serail2wifi/ros_serail2wifi.egg-info
+[3.285s] writing ../../build/ros_serail2wifi/ros_serail2wifi.egg-info/PKG-INFO
+[3.286s] writing dependency_links to ../../build/ros_serail2wifi/ros_serail2wifi.egg-info/dependency_links.txt
+[3.286s] writing entry points to ../../build/ros_serail2wifi/ros_serail2wifi.egg-info/entry_points.txt
+[3.287s] writing requirements to ../../build/ros_serail2wifi/ros_serail2wifi.egg-info/requires.txt
+[3.287s] writing top-level names to ../../build/ros_serail2wifi/ros_serail2wifi.egg-info/top_level.txt
+[3.294s] writing manifest file '../../build/ros_serail2wifi/ros_serail2wifi.egg-info/SOURCES.txt'
+[3.296s] reading manifest file '../../build/ros_serail2wifi/ros_serail2wifi.egg-info/SOURCES.txt'
+[3.296s] writing manifest file '../../build/ros_serail2wifi/ros_serail2wifi.egg-info/SOURCES.txt'
+[3.299s] running build
+[3.300s] running build_py
+[3.303s] creating /home/orangepi/fishbot_ws/build/ros_serail2wifi/build
+[3.315s] creating /home/orangepi/fishbot_ws/build/ros_serail2wifi/build/lib
+[3.324s] creating /home/orangepi/fishbot_ws/build/ros_serail2wifi/build/lib/ros_serail2wifi
+[3.338s] copying ros_serail2wifi/tcpserver.py -> /home/orangepi/fishbot_ws/build/ros_serail2wifi/build/lib/ros_serail2wifi
+[3.339s] copying ros_serail2wifi/__init__.py -> /home/orangepi/fishbot_ws/build/ros_serail2wifi/build/lib/ros_serail2wifi
+[3.342s] running install
+[3.347s] running install_lib
+[3.347s] creating /home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages/ros_serail2wifi
+[3.351s] copying /home/orangepi/fishbot_ws/build/ros_serail2wifi/build/lib/ros_serail2wifi/tcpserver.py -> /home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages/ros_serail2wifi
+[3.354s] copying /home/orangepi/fishbot_ws/build/ros_serail2wifi/build/lib/ros_serail2wifi/__init__.py -> /home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages/ros_serail2wifi
+[3.355s] byte-compiling /home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages/ros_serail2wifi/tcpserver.py to tcpserver.cpython-310.pyc
+[3.358s] byte-compiling /home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages/ros_serail2wifi/__init__.py to __init__.cpython-310.pyc
+[3.364s] running install_data
+[3.369s] creating /home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ament_index
+[3.378s] creating /home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ament_index/resource_index
+[3.379s] creating /home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ament_index/resource_index/packages
+[3.380s] copying resource/ros_serail2wifi -> /home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ament_index/resource_index/packages
+[3.387s] copying package.xml -> /home/orangepi/fishbot_ws/install/ros_serail2wifi/share/ros_serail2wifi
+[3.390s] running install_egg_info
+[3.390s] Copying ../../build/ros_serail2wifi/ros_serail2wifi.egg-info to /home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages/ros_serail2wifi-0.0.0-py3.10.egg-info
+[3.393s] running install_scripts
+[3.496s] Installing tcp_server script to /home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/ros_serail2wifi
+[3.503s] writing list of installed files to '/home/orangepi/fishbot_ws/build/ros_serail2wifi/install.log'
+[3.914s] Invoked command in '/home/orangepi/fishbot_ws/src/ros_serial2wifi' returned '0': PYTHONPATH=/home/orangepi/fishbot_ws/build/ros_serail2wifi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/orangepi/fishbot_ws/install/ros_serail2wifi/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_serail2wifi build --build-base /home/orangepi/fishbot_ws/build/ros_serail2wifi/build install --record /home/orangepi/fishbot_ws/build/ros_serail2wifi/install.log --single-version-externally-managed install_data
