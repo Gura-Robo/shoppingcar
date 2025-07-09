@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>download.jpg</file>
+        <file>paycode.png</file>
+    </qresource>
+    <qresource prefix="/gif">
+        <file>winking.gif</file>
+        <file>poke.gif</file>
+    </qresource>
+</RCC>
