@@ -1,0 +1,29 @@
+# Build directories
+build-*/
+build-Shopping_GUI-unknown-Debug/
+
+# Qt / qmake generated files
+Makefile
+Makefile.*
+.qmake.stash
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.o
+*.obj
+*.so
+*.dylib
+*.a
+
+# Compiled executable
+Shopping_GUI/Shopping_GUI
+
+# Qt Creator local config
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# OS metadata
+.DS_Store
+Thumbs.db
